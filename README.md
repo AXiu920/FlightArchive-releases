@@ -24,17 +24,7 @@
 
 ## 校验
 
-下载后建议核对 SHA-256。PowerShell：
-
-```powershell
-Get-ChildItem .\FlightArchive-***-x64-setup.exe | Get-FileHash -Algorithm SHA256
-```
-
-或 cmd（把文件名换成实际下载到的那个）：
-
-```
-certutil -hashfile 你的安装包文件名 SHA256
-```
+下载后建议核对 SHA-256。
 
 结果应与该版本 Release 附件里的 `FlightArchive-***-x64-setup.exe.sha256.txt` 一致。不一致就不要运行。
 
